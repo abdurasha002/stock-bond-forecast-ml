@@ -94,6 +94,30 @@ Current chronological test-set results:
 
 Financial market prediction is noisy by nature, so the project emphasizes disciplined validation, realistic expectations, and explainable signals rather than unrealistic accuracy claims.
 
+## Visual Reports
+
+Generate all report images with:
+
+```bash
+python src/visualize.py
+```
+
+### Dashboard Preview
+
+![Stock and bond dashboard preview](reports/dashboard_preview.png)
+
+### Market Overview
+
+![Stock and bond market overview](reports/market_overview.png)
+
+### Model Comparison
+
+![Stock and bond model comparison](reports/model_comparison.png)
+
+### Confusion Matrix
+
+![Stock and bond confusion matrix](reports/confusion_matrix.png)
+
 ## Resume Bullets
 
 - Built a time-series-aware ML pipeline to forecast 5-trading-day SPY direction using equity, bond, momentum, volatility, and cross-asset features.
